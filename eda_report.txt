@@ -1,0 +1,21 @@
+
+=========================================================
+FULL EDA REPORT — CRYPTOCURRENCY MARKET ANALYSIS
+=========================================================
+
+OBSERVATIONS:
+
+1. Cryptocurrency prices are highly right-skewed.
+2. A few coins dominate the market capitalization.
+3. Most cryptocurrencies have relatively low prices.
+4. Market cap and trading volume show strong positive correlation.
+5. Several outliers exist in both price and market cap.
+6. Bitcoin and Ethereum heavily influence distribution shape.
+7. Daily price changes are centered around small percentages.
+8. Heatmap reveals volume and market cap are strongly related.
+9. Pairplot shows non-linear relationships in some variables.
+10. The crypto market demonstrates extremely unequal distribution.
+
+MOST INTERESTING RELATIONSHIP:
+Market cap and total trading volume appear strongly correlated,
+suggesting larger projects naturally attract more trading activity.
